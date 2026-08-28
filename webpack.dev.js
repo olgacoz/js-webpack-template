@@ -1,11 +1,11 @@
-import { merge } from 'webpack-merge';
-import common from './webpack.common.js';
+import { merge } from "webpack-merge";
+import common from "./webpack.common.js";
 
 export default merge(common, {
-  mode: 'development',
+  mode: "development",
   devtool: "eval-source-map",
   output: {
-    filename: 'main.js',
+    filename: "main.js",
   },
   devServer: {
     watchFiles: ["./src/template.html"],
@@ -14,7 +14,7 @@ export default merge(common, {
     rules: [
       {
         test: /\.css$/i,
-        use: ['style-loader', 'css-loader'],
+        use: ["style-loader", "css-loader"],
       },
     ],
   },

@@ -1,15 +1,15 @@
-import path from 'node:path';
-import HtmlWebpackPlugin from 'html-webpack-plugin';
+import path from "node:path";
+import HtmlWebpackPlugin from "html-webpack-plugin";
 
 export default {
-  entry: './src/index.js',
+  entry: "./src/index.js",
   output: {
-    path: path.resolve(import.meta.dirname, 'dist'),
+    path: path.resolve(import.meta.dirname, "dist"),
     clean: true,
   },
   plugins: [
     new HtmlWebpackPlugin({
-      template: './src/template.html',
+      template: "./src/template.html",
     }),
   ],
   module: {
