@@ -5,7 +5,7 @@
   "description": "",
   "main": "src/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "jest",
     "build": "webpack --config webpack.prod.js",
     "dev": "webpack serve --open --config webpack.dev.js",
     "deploy": "git subtree push --prefix dist origin gh-pages"
@@ -15,12 +15,14 @@
   "license": "MIT",
   "type": "module",
   "devDependencies": {
+    "@babel/preset-env": "^7.29.7",
     "@eslint/js": "^10.0.1",
     "css-loader": "^7.1.4",
     "css-minimizer-webpack-plugin": "^8.0.0",
-    "eslint": "^10.9.1",
-    "globals": "^17.11.0",
+    "eslint": "^10.10.0",
+    "globals": "^17.12.0",
     "html-webpack-plugin": "^5.6.8",
+    "jest": "^30.5.1",
     "mini-css-extract-plugin": "^2.10.2",
     "prettier": "3.9.6",
     "style-loader": "^4.0.0",
